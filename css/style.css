@@ -268,6 +268,11 @@ body {
     position: relative;
 }
 
+.workout-plan:nth-child(3) {
+    background-color: rgba(255, 255, 0, 0.35);
+    border-left: 6px solid orange;
+}
+
 .exercise-item:nth-child(2)::before,
 .exercise-item:nth-child(4)::before {
     content: "⚡";

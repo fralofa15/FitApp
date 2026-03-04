@@ -268,6 +268,23 @@ body {
     position: relative;
 }
 
+.stats-grid:nth-child(1)::before{
+	 content: "🔥";
+}
+
+
+.stats-grid:nth-child(3){
+	background: linear-gradient(90deg, #667eea, #764ba2);
+}
+
+.stats-grid:nth-child(3) .stat-number {
+    color: white;
+}
+
+.stats-grid:nth-child(3) .stat-label {
+    color: white;
+}
+
 .workout-plan:nth-child(3) {
     background-color: rgba(255, 255, 0, 0.35);
     border-left: 6px solid orange;
